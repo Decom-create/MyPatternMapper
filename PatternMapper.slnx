@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="src/managed/PatternMapper.csproj" Id="45627dcc-0e69-4743-b810-00def19bc4d2">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="src/native/PatternMapper.Geometry.vcxproj" Id="9bafd932-478c-48a9-be1e-2979b07ef9e0" />
+</Solution>
