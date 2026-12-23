@@ -6,3 +6,6 @@ Surface-based pattern mapping add-in for SOLIDWORKS.
 
 The function for creating your own sketches was also implemented; the graphic editor was written from scratch, but in the image and likeness of SolidWorks.
 ![2](assets/2.png)
+
+
+Additionally, a convenient exe file is included so that you can test this feature.
