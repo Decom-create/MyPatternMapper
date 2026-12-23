@@ -1,7 +1,0 @@
-﻿  pch.cpp
-  dllmain.cpp
-  pm_geometry.c
-  pm_sketch_editor_win32.c
-  Создание кода...
-     Создается библиотека C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper_Geometry.lib и объект C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper_Geometry.exp
-  PatternMapper.Geometry.vcxproj -> C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper_Geometry.dll
