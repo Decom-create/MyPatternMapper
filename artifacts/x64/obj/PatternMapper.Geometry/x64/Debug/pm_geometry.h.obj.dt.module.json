@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\projects\\PatternMapper\\artifacts\\obj\\PatternMapper.Geometry\\x64\\Debug\\pm_geometry.h.obj.dt.obj",
+            "outputs": [
+                "C:\\projects\\PatternMapper\\artifacts\\obj\\PatternMapper.Geometry\\x64\\Debug\\pm_geometry.h.obj.dt.module.json",
+                "C:\\projects\\PatternMapper\\artifacts\\obj\\PatternMapper.Geometry\\x64\\Debug\\pm_geometry.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
