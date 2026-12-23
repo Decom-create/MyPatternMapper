@@ -1,0 +1,8 @@
+C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper.dll
+C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper.pdb
+C:\projects\PatternMapper\artifacts\x64\Debug\PatternMapper.tlb
+C:\projects\PatternMapper\src\managed\obj\x64\Debug\PatternMapper.csproj.AssemblyReference.cache
+C:\projects\PatternMapper\src\managed\obj\x64\Debug\PatternMapper.csproj.CoreCompileInputs.cache
+C:\projects\PatternMapper\src\managed\obj\x64\Debug\PatternM.14FC2CC6.Up2Date
+C:\projects\PatternMapper\src\managed\obj\x64\Debug\PatternMapper.dll
+C:\projects\PatternMapper\src\managed\obj\x64\Debug\PatternMapper.pdb
