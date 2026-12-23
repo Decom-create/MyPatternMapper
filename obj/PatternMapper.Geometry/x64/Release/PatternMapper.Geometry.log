@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  dllmain.cpp
+  pm_geometry.c
+  pm_sketch_editor_win32.c
+     Создается библиотека C:\projects\PatternMapper\artifacts\x64\Release\PatternMapper_Geometry.lib и объект C:\projects\PatternMapper\artifacts\x64\Release\PatternMapper_Geometry.exp
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 119 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  PatternMapper.Geometry.vcxproj -> C:\projects\PatternMapper\artifacts\x64\Release\PatternMapper_Geometry.dll
